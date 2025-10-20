@@ -1,0 +1,209 @@
+/* Reset simple */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    background-color: #f5f5f5;
+}
+
+/* Header */
+header {
+    background-color: #0d6efd; /* bleu vif */
+    color:#fff;
+    padding: 10px 20px; /* Ajusté pour un meilleur affichage */
+    position: relative;
+}
+
+header .logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    position: absolute;
+    top: 10px;
+    left: 20px;
+}
+
+/* Barre de recherche */
+header .search-bar {
+    width: 100%;
+    max-width: 600px;
+    margin: 40px auto 10px; /* Espacement après le logo et avant le menu */
+    display: flex;
+    justify-content: center;
+}
+
+header .search-bar input {
+    width: 100%;
+    padding: 8px;
+    border: none;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+/* Menu de navigation */
+header nav {
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1em;
+}
+
+/* Media Queries pour mobile */
+@media (max-width: 768px) {
+    header .logo {
+        font-size: 1.2em; /* Réduit la taille sur mobile */
+    }
+
+    header .search-bar {
+        margin: 30px auto 10px; /* Ajuste l'espacement */
+        max-width: 90%; /* Réduit la largeur sur mobile */
+    }
+
+    header .search-bar input {
+        font-size: 12px; /* Réduit la taille du texte */
+    }
+
+    header nav ul {
+        flex-direction: column; /* Empile les liens verticalement */
+        gap: 10px; /* Réduit l'espace entre les liens */
+    }
+
+    header nav ul li a {
+        font-size: 0.9em; /* Réduit la taille du texte */
+    }
+}
+
+/* Bannière */
+.banner {
+  background: linear-gradient(rgba(135,206,250,0.6), rgba(135,206,250,0.6)),
+                url('ton-image.jpg') no-repeat center center/cover;
+    color: #fff; /* texte en blanc */
+    text-align: center;
+    padding: 100px 20px;  /* Augmenté pour donner plus d'espace */
+    min-height: 300px; /* Hauteur minimale pour éviter que la bannière soit trop petite */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    max-width: 80%; /* Limite la largeur du texte */
+}
+
+.banner p {
+    font-size: 1.2em;
+    max-width: 80%; /* Limite la largeur du texte */
+}
+
+/* Produits */
+.product-grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 50px 20px;
+    gap: 20px;
+}
+
+.product {
+    background-color: white;
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+}
+
+.product img {
+    width: 100%;
+    height: auto;
+}
+
+.product button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    border: none;
+    background-color: #0077b6;
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.product button:hover {
+    background-color: #005f8a; /* effet hover bleu foncé */
+}
+
+/* À propos */
+#apropos {
+    text-align: center;
+    width: 100%;
+}
+
+#apropos img {
+    max-width: 400px !important;
+    width: 100% !important;
+    height: auto !important;
+    display: block !important;
+    margin: 20px auto !important;
+}
+
+/* Contact */
+#contact {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: auto;
+}
+
+#contact input, #contact textarea {
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    width: 100%;
+}
+
+#contact button {
+    background-color: #0077b6;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* Footer */
+footer {
+    background-color: #023e8a;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+footer .socials a {
+    color: white;
+    text-decoration: none;
+    margin: 0 5px;
+}
